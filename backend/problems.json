@@ -1,0 +1,102 @@
+[
+  {
+    "problem_title": "Two Sum",
+    "problem_description": "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target. You may assume that each input would have exactly one solution. Input is given as two lines: first line is space-separated integers (the array), second line is the target integer. Print the two indices separated by a space (0-indexed, smaller index first).",
+    "test_cases": [
+      {
+        "input": "2 7 11 15\n9",
+        "expected_output": "0 1",
+        "description": "Basic case"
+      },
+      {
+        "input": "3 2 4\n6",
+        "expected_output": "1 2",
+        "description": "Non-adjacent elements"
+      },
+      {
+        "input": "3 3\n6",
+        "expected_output": "0 1",
+        "description": "Duplicate elements"
+      }
+    ]
+  },
+  {
+    "problem_title": "Reverse a String",
+    "problem_description": "Read a string from stdin and print it reversed. The input is a single line containing the string.",
+    "test_cases": [
+      {
+        "input": "hello",
+        "expected_output": "olleh",
+        "description": "Basic word"
+      },
+      {
+        "input": "racecar",
+        "expected_output": "racecar",
+        "description": "Palindrome"
+      },
+      {
+        "input": "CodeProbe",
+        "expected_output": "eborPedoC",
+        "description": "Mixed case"
+      }
+    ]
+  },
+  {
+    "problem_title": "FizzBuzz",
+    "problem_description": "Read an integer N from stdin. Print numbers from 1 to N. For multiples of 3 print Fizz, for multiples of 5 print Buzz, for multiples of both print FizzBuzz. Each number/word on a new line.",
+    "test_cases": [
+      {
+        "input": "5",
+        "expected_output": "1\n2\nFizz\n4\nBuzz",
+        "description": "First 5 numbers"
+      },
+      {
+        "input": "15",
+        "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz",
+        "description": "Full FizzBuzz cycle"
+      }
+    ]
+  },
+  {
+    "problem_title": "Palindrome Check",
+    "problem_description": "Read a string from stdin and print True if it is a palindrome (ignoring case and spaces), False otherwise.",
+    "test_cases": [
+      {
+        "input": "racecar",
+        "expected_output": "True",
+        "description": "Simple palindrome"
+      },
+      {
+        "input": "A man a plan a canal Panama",
+        "expected_output": "True",
+        "description": "Phrase palindrome"
+      },
+      {
+        "input": "hello",
+        "expected_output": "False",
+        "description": "Not a palindrome"
+      }
+    ]
+  },
+  {
+    "problem_title": "Fibonacci Sequence",
+    "problem_description": "Read an integer N from stdin. Print the first N Fibonacci numbers separated by spaces. F(1)=1, F(2)=1, F(3)=2, ...",
+    "test_cases": [
+      {
+        "input": "5",
+        "expected_output": "1 1 2 3 5",
+        "description": "First 5 Fibonacci numbers"
+      },
+      {
+        "input": "1",
+        "expected_output": "1",
+        "description": "Single number"
+      },
+      {
+        "input": "8",
+        "expected_output": "1 1 2 3 5 8 13 21",
+        "description": "First 8 Fibonacci numbers"
+      }
+    ]
+  }
+]
